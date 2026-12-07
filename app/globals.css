@@ -1,0 +1,195 @@
+
+@import "tailwindcss";
+
+:root {
+  --maroon: #571c2b;
+  --maroon-dark: #35111c;
+  --maroon-light: #713346;
+  --gold: #b28a45;
+  --gold-light: #d6b46a;
+  --ivory: #f4ebdd;
+  --cream: #fbf8f2;
+  --ink: #292321;
+  --muted: #74685e;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--ivory);
+  color: var(--ink);
+  font-family: Arial, Helvetica, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+.serif {
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+a {
+  transition:
+    color 0.25s ease,
+    background-color 0.25s ease,
+    border-color 0.25s ease;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+::selection {
+  background: var(--gold-light);
+  color: var(--maroon-dark);
+}
+
+/* Reusable page styles */
+
+.page-shell {
+  min-height: 100vh;
+  background: var(--ivory);
+}
+
+.section-container {
+  width: min(1180px, calc(100% - 48px));
+  margin-inline: auto;
+}
+
+.eyebrow {
+  color: var(--gold);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+}
+
+.section-heading {
+  color: var(--maroon);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(2.2rem, 5vw, 3.8rem);
+  line-height: 1.12;
+  font-weight: 400;
+}
+
+.gold-line {
+  width: 64px;
+  height: 2px;
+  background: var(--gold);
+}
+
+.primary-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 14px 25px;
+  background: var(--maroon);
+  color: var(--ivory);
+  border: 1px solid var(--maroon);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.primary-button:hover {
+  background: var(--maroon-dark);
+  border-color: var(--maroon-dark);
+}
+
+.outline-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 14px 25px;
+  color: var(--maroon);
+  border: 1px solid var(--gold);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.outline-button:hover {
+  background: var(--maroon);
+  color: var(--ivory);
+  border-color: var(--maroon);
+}
+
+/* About page */
+
+.about-hero {
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(
+      circle at 85% 25%,
+      rgba(214, 180, 106, 0.15),
+      transparent 30%
+    ),
+    linear-gradient(120deg, var(--maroon-dark), var(--maroon));
+  color: var(--ivory);
+}
+
+.about-hero::after {
+  content: "नृत्य";
+  position: absolute;
+  right: 5%;
+  bottom: -65px;
+  color: rgba(244, 235, 221, 0.055);
+  font-family: Georgia, serif;
+  font-size: clamp(180px, 30vw, 360px);
+  line-height: 1;
+  pointer-events: none;
+}
+
+.about-intro-card {
+  border: 1px solid rgba(178, 138, 69, 0.35);
+  background: var(--cream);
+}
+
+.director-panel {
+  background: var(--maroon);
+  color: var(--ivory);
+}
+
+.dance-card {
+  border: 1px solid rgba(178, 138, 69, 0.35);
+  background: var(--cream);
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.dance-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 16px 35px rgba(53, 17, 28, 0.09);
+}
+
+@media (max-width: 640px) {
+  .section-container {
+    width: min(100% - 32px, 1180px);
+  }
+
+  .primary-button,
+  .outline-button {
+    padding: 13px 18px;
+    font-size: 11px;
+  }
+}
