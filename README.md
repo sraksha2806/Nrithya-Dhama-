@@ -48,6 +48,3 @@ Push the project to GitHub, import it into Vercel, and add the two environment v
 
 Review all text, contact details, address, and video embeds before publishing. Ensure the academy has permission to publish identifiable student images/videos. The project intentionally does not invent class timings, fees, awards, testimonials, or founder biography.
 
-## MVP limits
-
-This version includes working enquiry persistence and status management once Supabase is configured. Video entries are currently maintained in the source code, not through an admin editor. Events management, student records, attendance, fee management, chatbot, and advanced analytics are not included in this MVP.
